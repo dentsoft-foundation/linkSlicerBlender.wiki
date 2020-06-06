@@ -9,7 +9,7 @@
 > C:\Users\[USER]\AppData\Roaming\Blender Foundation\Blender\ [VERSION]\scripts\addons
 9. Further navigate and open slicer_link and select slicer_module, then Select Folder.
 10. Click OK in Settings panel, when asked to restart 3D Slicer click Yes.
-11. The add-on should now appear in the Modules drop-down menu, under Examples.
-12. Use Blender Monitor.
+11. The add-on should now appear in the Modules drop-down menu, under Dentistry.
+12. Use linkSlicerBlender.
 
 For assistance reach out to talmazovg@dentsoft.foundation
