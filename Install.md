@@ -1,8 +1,7 @@
 1. Download the add-on from our socket repository tree:
 > https://github.com/dentsoft-foundation/linkSlicerBlender/tree/socket
-2. Extract the ZIP file.
 3. Open Blender, go to Preferences, Add-ons, then click Install...
-4. Navigate to the unzipped folder and Install Add-on slicer_link.zip
+4. Navigate to the folder, select the .zip, and Install Add-on slicer_link.zip
 5. The add-on will appear in the Preferences panel list, make sure to enable it by clicking on the box!
 6. If successful, the add-on panel will appear on the right side in the Panel under 'Open Dental CAD'. If the right side panels cannot be seen, press 'N' to show it.
 7. Open 3D Slicer, navigate to Application Settings (via Edit menu) then Modules.
